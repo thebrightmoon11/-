@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="th"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>แก๊ส · ความร้อน · ของแข็ง · ของไหล · ฟิสิกส์ ม.5</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;700&amp;family=JetBrains+Mono:wght@400;600&amp;family=Noto+Serif+Thai:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d1117;--bg2:#161b22;--bg3:#1c2230;--surface:#21262d;
+  --border:rgba(255,255,255,0.08);--border2:rgba(255,255,255,0.14);
+  --text:#e6edf3;--text2:#8b949e;--text3:#6e7681;
+  --accent:#e05c5c;--accent2:#f08a8a;
+  --blue:#58a6ff;--green:#3fb950;--red:#f85149;
+  --purple:#bc8cff;--teal:#3fb9e0;--orange:#ff9500;
+  --amber:#e8a838;--pink:#f778ba;--lime:#a8f7a2;
+  --mono:'JetBrains Mono',monospace;--thai:'Sarabun',sans-serif;--serif:'Noto Serif Thai',serif;
+  --r:10px;--r-sm:6px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--thai);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+nav{position:sticky;top:0;z-index:100;background:rgba(13,17,23,0.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 1.5rem}
+.nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:54px;gap:1rem}
+.nav-logo{font-size:13px;font-weight:500;color:var(--accent);letter-spacing:0.04em;white-space:nowrap;font-family:var(--mono)}
+.nav-links{display:flex;gap:0.1rem;overflow-x:auto;-ms-overflow-style:none;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{font-size:12px;color:var(--text2);text-decoration:none;padding:5px 10px;border-radius:6px;white-space:nowrap;transition:all .2s}
+.nav-links a:hover{color:var(--text);background:var(--surface)}
+.page{max-width:1100px;margin:0 auto;padding:0 1.5rem 4rem}
+.hero{padding:4rem 0 3rem;border-bottom:1px solid var(--border);margin-bottom:3rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-80px;right:-60px;width:500px;height:500px;background:radial-gradient(circle,rgba(224,92,92,0.07) 0%,transparent 70%);pointer-events:none}
+.hero-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(224,92,92,0.1);border:1px solid rgba(224,92,92,0.25);color:var(--accent);font-size:12px;font-weight:500;padding:4px 12px;border-radius:20px;margin-bottom:1.2rem;font-family:var(--mono);letter-spacing:0.04em}
+.hero h1{font-family:var(--serif);font-size:clamp(26px,5vw,46px);font-weight:600;color:var(--text);line-height:1.2;margin-bottom:0.5rem}
+.hero-en{font-family:var(--mono);font-size:clamp(12px,2vw,16px);color:var(--text3);margin-bottom:1.2rem;letter-spacing:0.04em}
+.hero-desc{font-size:15px;color:var(--text2);max-width:640px;line-height:1.8}
+.hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.5rem}
+.chip{font-size:12px;color:var(--text2);background:var(--surface);border:1px solid var(--border);padding:4px 12px;border-radius:20px}
+.chapter-div{display:flex;align-items:center;gap:1rem;margin:3rem 0 2rem;padding:1rem 1.5rem;background:var(--bg2);border:1px solid var(--border2);border-radius:var(--r)}
+.chapter-icon{font-size:26px;line-height:1}
+.chapter-title{font-size:18px;font-weight:500;color:var(--text);font-family:var(--serif)}
+.chapter-sub{font-size:13px;color:var(--text3);font-family:var(--mono)}
+section{margin-bottom:3.5rem}
+.sec-header{display:flex;align-items:center;gap:12px;margin-bottom:1.5rem}
+.sec-num{font-family:var(--mono);font-size:11px;color:var(--accent);background:rgba(224,92,92,0.08);border:1px solid rgba(224,92,92,0.2);padding:2px 8px;border-radius:4px}
+.sec-title{font-size:20px;font-weight:500;color:var(--text)}
+.grid{display:grid;gap:1rem}
+.g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:1.25rem 1.5rem}
+.ca{border-top:2px solid var(--accent)}.cb{border-top:2px solid var(--blue)}.cg{border-top:2px solid var(--green)}.ct{border-top:2px solid var(--teal)}.cp{border-top:2px solid var(--purple)}.cr{border-top:2px solid var(--red)}.co{border-top:2px solid var(--orange)}.cam{border-top:2px solid var(--amber)}.cpk{border-top:2px solid var(--pink)}.cl{border-top:2px solid var(--lime)}
+.card-label{font-size:11px;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;color:var(--text3);font-family:var(--mono);margin-bottom:0.6rem}
+.card-body{font-size:14px;color:var(--text2);line-height:1.75}
+.eq-block{background:var(--bg3);border:1px solid var(--border2);border-left:3px solid var(--accent);border-radius:0 var(--r-sm) var(--r-sm) 0;padding:0.65rem 1rem;margin:0.45rem 0;font-family:var(--mono);font-size:14px;font-weight:600;color:var(--text);letter-spacing:0.02em}
+.eq-block.b{border-left-color:var(--blue)}.eq-block.g{border-left-color:var(--green)}.eq-block.p{border-left-color:var(--purple)}.eq-block.r{border-left-color:var(--red)}.eq-block.o{border-left-color:var(--orange)}.eq-block.t{border-left-color:var(--teal)}.eq-block.am{border-left-color:var(--amber)}.eq-block.pk{border-left-color:var(--pink)}.eq-block.l{border-left-color:var(--lime)}
+.eq-sub{font-size:12px;color:var(--text3);font-family:var(--mono);margin-top:2px;margin-bottom:0.4rem}
+.badge{display:inline-flex;align-items:center;font-size:12px;padding:2px 9px;border-radius:12px;font-weight:500;margin:2px}
+.ba{background:rgba(224,92,92,0.1);color:var(--accent);border:1px solid rgba(224,92,92,0.2)}
+.bb{background:rgba(88,166,255,0.1);color:var(--blue);border:1px solid rgba(88,166,255,0.2)}
+.bg{background:rgba(63,185,80,0.1);color:var(--green);border:1px solid rgba(63,185,80,0.2)}
+.bt{background:rgba(63,185,224,0.1);color:var(--teal);border:1px solid rgba(63,185,224,0.2)}
+.bp{background:rgba(188,140,255,0.1);color:var(--purple);border:1px solid rgba(188,140,255,0.2)}
+.br{background:rgba(248,81,73,0.1);color:var(--red);border:1px solid rgba(248,81,73,0.2)}
+.bo{background:rgba(255,149,0,0.1);color:var(--orange);border:1px solid rgba(255,149,0,0.2)}
+.bam{background:rgba(232,168,56,0.1);color:var(--amber);border:1px solid rgba(232,168,56,0.2)}
+hr.div{border:none;border-top:1px solid var(--border);margin:0.9rem 0}
+.callout{background:rgba(224,92,92,0.05);border:1px solid rgba(224,92,92,0.18);border-left:3px solid var(--accent);border-radius:0 var(--r-sm) var(--r-sm) 0;padding:0.75rem 1rem;font-size:14px;color:var(--text2);margin:0.75rem 0;line-height:1.7}
+.callout.b{background:rgba(88,166,255,0.05);border-color:rgba(88,166,255,0.18);border-left-color:var(--blue)}
+.callout.g{background:rgba(63,185,80,0.05);border-color:rgba(63,185,80,0.18);border-left-color:var(--green)}
+.callout.t{background:rgba(63,185,224,0.05);border-color:rgba(63,185,224,0.18);border-left-color:var(--teal)}
+.callout.p{background:rgba(188,140,255,0.05);border-color:rgba(188,140,255,0.18);border-left-color:var(--purple)}
+.callout.o{background:rgba(255,149,0,0.05);border-color:rgba(255,149,0,0.18);border-left-color:var(--orange)}
+.callout.am{background:rgba(232,168,56,0.05);border-color:rgba(232,168,56,0.18);border-left-color:var(--amber)}
+.table-wrap{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);overflow:auto}
+.sum-table{width:100%;border-collapse:collapse;font-size:13px}
+.sum-table th{background:var(--bg3);color:var(--text3);font-size:11px;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;padding:9px 12px;font-family:var(--mono);text-align:left;border-bottom:2px solid var(--border2)}
+.sum-table td{padding:9px 12px;border-bottom:1px solid var(--border);color:var(--text2);vertical-align:middle}
+.sum-table tr:last-child td{border-bottom:none}
+.sum-table tr:hover td{background:var(--bg3)}
+.ei{font-family:var(--mono);font-size:13px;color:var(--accent2)}
+canvas{display:block;border-radius:var(--r-sm)}
+.ctrl-row{display:flex;align-items:center;gap:12px;font-size:13px;margin:6px 0}
+.ctrl-row label{min-width:120px;color:var(--text2)}
+.ctrl-row input[type=range]{flex:1;-webkit-appearance:none;appearance:none;height:4px;border-radius:2px;background:var(--surface);outline:none;cursor:pointer}
+.ctrl-row input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:var(--accent);cursor:pointer;transition:transform .1s}
+.ctrl-row input[type=range]::-webkit-slider-thumb:hover{transform:scale(1.2)}
+.ctrl-row .val{min-width:60px;text-align:right;font-family:var(--mono);font-size:12px;color:var(--accent2)}
+.problem{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;margin-bottom:1rem}
+.problem-head{padding:1rem 1.25rem;cursor:pointer;display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;user-select:none;transition:background .2s}
+.problem-head:hover{background:var(--bg3)}
+.problem-num{font-family:var(--mono);font-size:11px;color:var(--accent);background:rgba(224,92,92,0.08);border:1px solid rgba(224,92,92,0.2);padding:2px 8px;border-radius:4px;white-space:nowrap;flex-shrink:0}
+.problem-q{font-size:14px;color:var(--text);line-height:1.65;flex:1}
+.toggle-icon{font-size:18px;color:var(--text3);flex-shrink:0;line-height:1}
+.problem-body{border-top:1px solid var(--border);padding:1.25rem;display:none}
+.problem-body.open{display:block}
+.step{display:flex;gap:12px;margin:8px 0;font-size:14px}
+.step-num{min-width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:var(--mono);margin-top:2px}
+.step-text{color:var(--text2);line-height:1.7}
+.answer-box{background:rgba(63,185,80,0.06);border:1px solid rgba(63,185,80,0.25);border-radius:var(--r-sm);padding:0.75rem 1rem;margin-top:1rem}
+.answer-label{font-size:11px;font-weight:500;color:var(--green);font-family:var(--mono);letter-spacing:0.05em;margin-bottom:4px}
+.answer-val{color:var(--text);font-family:var(--mono);font-size:14px;font-weight:600}
+.given-box{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r-sm);padding:0.7rem 1rem;margin-bottom:0.75rem;font-size:13px;color:var(--text2);font-family:var(--mono)}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
+.reveal.visible{opacity:1;transform:none}
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--surface);border-radius:3px}
+footer{border-top:1px solid var(--border);padding:2rem 0;text-align:center;color:var(--text3);font-size:13px}
+@media(max-width:640px){.page{padding:0 1rem 3rem}.hero{padding:2.5rem 0 2rem}.hero h1{font-size:24px}.problem-q{font-size:13px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">แก๊ส · ความร้อน · ของไหล · ม.5</div>
+    <div class="nav-links">
+      <a href="#gas-laws">กฎแก๊ส</a>
+      <a href="#kinetic">ทฤษฎีจลน์</a>
+      <a href="#thermo">อุณหพลศาสตร์</a>
+      <a href="#heat">ความร้อน</a>
+      <a href="#solid">ของแข็ง</a>
+      <a href="#fluid-static">ของไหลสถิต</a>
+      <a href="#fluid-dynamic">ของไหลพลวัต</a>
+      <a href="#summary">สรุป</a>
+      <a href="#problems">โจทย์</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page">
+
+<!-- HERO -->
+<div class="hero reveal visible">
+  <div class="hero-badge">ฟิสิกส์ ม.5 · บทที่ 8–10</div>
+  <h1>แก๊ส · ความร้อน<br>ของแข็ง · ของไหล</h1>
+  <div class="hero-en">Gases · Thermodynamics · Solids · Fluids</div>
+  <p class="hero-desc">ศึกษากฎของแก๊ส ทฤษฎีจลน์ของแก๊ส อุณหพลศาสตร์ การถ่ายโอนความร้อน สมบัติของของแข็ง สมดุลของไหลสถิต และพลศาสตร์ของไหล</p>
+  <div class="hero-chips">
+    <span class="chip">กฎของบอยล์ ชาร์ล อาโวกาโดร</span>
+    <span class="chip">แก๊สอุดมคติ</span>
+    <span class="chip">กฎอุณหพลศาสตร์</span>
+    <span class="chip">ความจุความร้อน</span>
+    <span class="chip">ความเค้น-ความเครียด</span>
+    <span class="chip">ความดันของไหล</span>
+    <span class="chip">กฎของแบร์นูลลี</span>
+  </div>
+</div>
+
+<!-- ============================= PART 1: GASES ============================= -->
+<div class="chapter-div reveal visible">
+  <div class="chapter-icon">💨</div>
+  <div>
+    <div class="chapter-title">ภาค 1 — แก๊สและอุณหพลศาสตร์</div>
+    <div class="chapter-sub">Gases &amp; Thermodynamics</div>
+  </div>
+</div>
+
+<!-- SECTION 1: GAS LAWS -->
+<section id="gas-laws" class="reveal visible">
+  <div class="sec-header"><span class="sec-num">01</span><h2 class="sec-title">กฎของแก๊ส</h2></div>
+
+  <div class="grid g3" style="margin-bottom:1rem">
+    <div class="card ca">
+      <div class="card-label">กฎของบอยล์ (T คงที่)</div>
+      <div class="eq-block" style="font-size:16px">PV = คงที่</div>
+      <div class="eq-block" style="font-size:14px">P₁V₁ = P₂V₂</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">T คงที่ · กระบวนการ Isothermal</div>
+      <canvas id="boyle-canvas" height="137" style="width: 257px; background: var(--bg3); height: 110px;" width="321"></canvas>
+      <div class="card-body" style="font-size:12px;margin-top:0.5rem">P ∝ 1/V (ความดันแปรผกผันกับปริมาตร)</div>
+    </div>
+    <div class="card cb">
+      <div class="card-label">กฎของชาร์ล (P คงที่)</div>
+      <div class="eq-block b" style="font-size:16px">V/T = คงที่</div>
+      <div class="eq-block b" style="font-size:14px">V₁/T₁ = V₂/T₂</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">P คงที่ · กระบวนการ Isobaric · T ต้องเป็น Kelvin</div>
+      <canvas id="charles-canvas" height="137" style="width: 257px; background: var(--bg3); height: 110px;" width="321"></canvas>
+      <div class="card-body" style="font-size:12px;margin-top:0.5rem">V ∝ T (ปริมาตรแปรผันตรงกับอุณหภูมิ K)</div>
+    </div>
+    <div class="card cg">
+      <div class="card-label">กฎของเกย์-ลูสแซก (V คงที่)</div>
+      <div class="eq-block g" style="font-size:16px">P/T = คงที่</div>
+      <div class="eq-block g" style="font-size:14px">P₁/T₁ = P₂/T₂</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">V คงที่ · กระบวนการ Isochoric · T เป็น Kelvin</div>
+      <canvas id="gaylu-canvas" height="137" style="width: 257px; background: var(--bg3); height: 110px;" width="321"></canvas>
+      <div class="card-body" style="font-size:12px;margin-top:0.5rem">P ∝ T (ความดันแปรผันตรงกับอุณหภูมิ K)</div>
+    </div>
+  </div>
+
+  <div class="grid g2">
+    <div class="card ct">
+      <div class="card-label">กฎแก๊สรวม &amp; แก๊สอุดมคติ</div>
+      <div class="eq-block t" style="font-size:15px">P₁V₁/T₁ = P₂V₂/T₂</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">กฎแก๊สรวม (Combined Gas Law)</div>
+      <div class="eq-block t" style="font-size:16px">PV = nRT</div>
+      <div class="eq-sub">n = โมล · R = 8.314 J/mol·K · T เป็น Kelvin</div>
+      <div class="eq-block t" style="font-size:14px">PV = NkT</div>
+      <div class="eq-sub">N = จำนวนโมเลกุล · k = 1.38×10⁻²³ J/K (ค่าคงตัวโบลต์ซมันน์)</div>
+      <div class="callout t" style="margin-top:0.75rem;font-size:13px">T(K) = T(°C) + 273.15 &nbsp;|&nbsp; STP: P = 101.3 kPa, T = 273 K</div>
+    </div>
+    <div class="card cam">
+      <div class="card-label">กฎของอาโวกาโดร &amp; โมล</div>
+      <div class="eq-block am" style="font-size:14px">V ∝ n (ที่ T, P คงที่)</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">ปริมาตรแปรผันตรงกับจำนวนโมล</div>
+      <hr class="div">
+      <div style="font-size:13px;color:var(--text2);line-height:1.9">
+        <div>เลขอาโวกาโดร N_A = <strong style="color:var(--text)">6.022 × 10²³</strong> โมเลกุล/โมล</div>
+        <div>n = m / M_r &nbsp;(m = มวล, M_r = มวลโมลาร์)</div>
+        <div>n = N / N_A &nbsp;(N = จำนวนโมเลกุล)</div>
+        <div>ที่ STP แก๊ส 1 mol มีปริมาตร <strong style="color:var(--text)">22.4 L</strong></div>
+        <div>ความดัน: 1 atm = 101,325 Pa = 760 mmHg</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Gas Law -->
+  <div class="card" style="margin-top:1rem">
+    <div class="card-label">จำลองกฎแก๊สอุดมคติ PV = nRT</div>
+    <canvas id="gas-sim-canvas" height="225" style="width: 1002px; background: var(--bg3); margin-top: 0.6rem; height: 180px;" width="1252"></canvas>
+    <div style="margin-top:0.75rem">
+      <div class="ctrl-row"><label>อุณหภูมิ T (K)</label><input type="range" id="gs-T" min="100" max="600" value="300"><span class="val" id="gs-T-out">464 K</span></div>
+      <div class="ctrl-row"><label>ปริมาตร V (L)</label><input type="range" id="gs-V" min="1" max="40" value="10"><span class="val" id="gs-V-out">25 L</span></div>
+      <div class="ctrl-row"><label>จำนวนโมล n</label><input type="range" id="gs-n" min="1" max="10" value="2" step="0.5"><span class="val" id="gs-n-out">2 mol</span></div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:0.6rem;font-size:13px;color:var(--text3)">
+      P = <span id="gs-P" style="color:var(--accent2);font-family:var(--mono);font-weight:600;margin-left:4px">308.6</span> kPa &nbsp;&nbsp;
+      E_k ต่อโมเลกุล = <span id="gs-Ek" style="color:var(--teal);font-family:var(--mono);font-weight:600;margin-left:4px">9.60</span> ×10⁻²¹ J
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2: KINETIC THEORY -->
+<section id="kinetic" class="reveal visible">
+  <div class="sec-header"><span class="sec-num">02</span><h2 class="sec-title">ทฤษฎีจลน์ของแก๊ส</h2></div>
+
+  <div class="grid g2" style="margin-bottom:1rem">
+    <div class="card ca">
+      <div class="card-label">พลังงานจลน์เฉลี่ยและความเร็ว rms</div>
+      <div class="eq-block" style="font-size:15px">E_k = ³⁄₂ kT = ³⁄₂ (R/N_A) T</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">พลังงานจลน์เฉลี่ยต่อโมเลกุล (J)</div>
+      <div class="eq-block" style="font-size:14px">E_k,total = ³⁄₂ nRT</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">พลังงานจลน์รวมของ n โมล</div>
+      <div class="eq-block" style="font-size:14px">v_rms = √(3RT/M) = √(3kT/m)</div>
+      <div class="eq-sub">M = มวลโมลาร์ (kg/mol) · m = มวลโมเลกุล (kg)</div>
+      <hr class="div">
+      <div style="font-size:13px;color:var(--text2);line-height:1.9">
+        <div>v_rms &gt; v_avg &gt; v_mp</div>
+        <div>v_avg = √(8RT/πM) &nbsp;|&nbsp; v_mp = √(2RT/M)</div>
+      </div>
+    </div>
+    <div class="card cp">
+      <div class="card-label">สมมติฐานทฤษฎีจลน์</div>
+      <div style="display:flex;flex-direction:column;gap:0.45rem;margin-top:0.5rem">
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.6rem 0.9rem;font-size:13px"><strong style="color:var(--purple)">1.</strong><span style="color:var(--text2)"> โมเลกุลมีจำนวนมาก เคลื่อนที่สุ่มทุกทิศทาง</span></div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.6rem 0.9rem;font-size:13px"><strong style="color:var(--purple)">2.</strong><span style="color:var(--text2)"> ขนาดโมเลกุลเล็กมากเทียบกับระยะห่าง</span></div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.6rem 0.9rem;font-size:13px"><strong style="color:var(--purple)">3.</strong><span style="color:var(--text2)"> การชนกันยืดหยุ่น ไม่เสียพลังงาน</span></div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.6rem 0.9rem;font-size:13px"><strong style="color:var(--purple)">4.</strong><span style="color:var(--text2)"> ไม่มีแรงระหว่างโมเลกุล (นอกจากตอนชน)</span></div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.6rem 0.9rem;font-size:13px"><strong style="color:var(--purple)">5.</strong><span style="color:var(--text2)"> พลังงานจลน์เฉลี่ย ∝ อุณหภูมิ (K) เท่านั้น</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Particle animation -->
+  <div class="card">
+    <div class="card-label">แอนิเมชันโมเลกุลแก๊ส — ปรับอุณหภูมิเพื่อดูความเร็วเปลี่ยน</div>
+    <canvas id="molecule-canvas" height="250" style="width: 1002px; background: var(--bg3); margin-top: 0.6rem; height: 200px;" width="1252"></canvas>
+    <div class="ctrl-row" style="margin-top:0.6rem"><label>อุณหภูมิ (K)</label><input type="range" id="mol-T" min="100" max="1000" value="300"><span class="val" id="mol-T-out">600 K</span></div>
+  </div>
+</section>
+
+<!-- SECTION 3: THERMODYNAMICS -->
+<section id="thermo" class="reveal visible">
+  <div class="sec-header"><span class="sec-num">03</span><h2 class="sec-title">อุณหพลศาสตร์ (Thermodynamics)</h2></div>
+
+  <div class="grid g2" style="margin-bottom:1rem">
+    <div class="card co">
+      <div class="card-label">กฎข้อที่ 1 — การอนุรักษ์พลังงาน</div>
+      <div class="eq-block o" style="font-size:16px">ΔU = Q − W</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">ΔU = การเปลี่ยนแปลงพลังงานภายใน · Q = ความร้อนเข้า · W = งานที่ระบบทำ</div>
+      <div class="eq-block o" style="font-size:14px">W = PΔV = P(V₂ − V₁)</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">งานจากการขยายตัว (P คงที่)</div>
+      <hr class="div">
+      <div style="font-size:13px;color:var(--text2);line-height:1.9">
+        <div><strong style="color:var(--text)">สัญลักษณ์:</strong> Q &gt; 0 ระบบรับความร้อน · Q &lt; 0 ระบบคายความร้อน</div>
+        <div>W &gt; 0 ระบบทำงานบนสิ่งแวดล้อม · W &lt; 0 สิ่งแวดล้อมทำงานบนระบบ</div>
+      </div>
+    </div>
+    <div class="card ca">
+      <div class="card-label">กระบวนการทางอุณหพลศาสตร์</div>
+      <div class="table-wrap" style="margin-top:0.5rem">
+        <table class="sum-table">
+          <thead><tr><th>กระบวนการ</th><th>คงที่</th><th>W</th><th>ΔU</th></tr></thead>
+          <tbody>
+            <tr><td><span class="badge ba">Isothermal</span></td><td>T</td><td class="ei">Q</td><td class="ei" style="color:var(--text3)">0 (ΔU=0)</td></tr>
+            <tr><td><span class="badge bb">Isobaric</span></td><td>P</td><td class="ei">PΔV</td><td class="ei">Q−PΔV</td></tr>
+            <tr><td><span class="badge bg">Isochoric</span></td><td>V</td><td class="ei" style="color:var(--text3)">0 (W=0)</td><td class="ei">Q</td></tr>
+            <tr><td><span class="badge bt">Adiabatic</span></td><td>—</td><td class="ei">−ΔU</td><td class="ei" style="color:var(--text3)">−W (Q=0)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid g3">
+    <div class="card ct">
+      <div class="card-label">กฎข้อที่ 0</div>
+      <div class="card-body" style="font-size:13px;line-height:1.85;margin-top:0.3rem">
+        ถ้าวัตถุ A อยู่ในสมดุลความร้อนกับ B และ B กับ C แล้ว A ต้องอยู่ในสมดุลกับ C ด้วย — นิยามอุณหภูมิ
+      </div>
+    </div>
+    <div class="card cp">
+      <div class="card-label">กฎข้อที่ 2</div>
+      <div class="card-body" style="font-size:13px;line-height:1.85;margin-top:0.3rem">
+        ความร้อนไหลเองจากร้อน→เย็นเสมอ ไม่กลับ<br>
+        เอนโทรปี (S) ของจักรวาลไม่ลดลง<br>
+        ΔS = Q/T (กระบวนการผันกลับได้)
+      </div>
+    </div>
+    <div class="card cg">
+      <div class="card-label">ประสิทธิภาพเครื่องจักร</div>
+      <div class="eq-block g" style="font-size:13px">e = W/Q_H = 1 − Q_C/Q_H</div>
+      <div class="eq-block g" style="font-size:13px;margin-top:0.3rem">e_Carnot = 1 − T_C/T_H</div>
+      <div class="eq-sub">T ต้องเป็น Kelvin · e_Carnot คือประสิทธิภาพสูงสุด</div>
+    </div>
+  </div>
+
+  <!-- PV diagram -->
+  <div class="card" style="margin-top:1rem">
+    <div class="card-label">แผนภาพ P-V สำหรับกระบวนการต่างๆ</div>
+    <canvas id="pv-canvas" height="250" style="width: 902px; background: var(--bg3); margin-top: 0.6rem; height: 200px;" width="1127"></canvas>
+    <div style="display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:0.6rem;font-size:12px">
+      <div style="display:flex;align-items:center;gap:5px"><div style="width:18px;height:2px;background:var(--accent)"></div><span style="color:var(--text2)">Isothermal (PV=C)</span></div>
+      <div style="display:flex;align-items:center;gap:5px"><div style="width:18px;height:2px;background:var(--blue)"></div><span style="color:var(--text2)">Isobaric (P=C)</span></div>
+      <div style="display:flex;align-items:center;gap:5px"><div style="width:18px;height:2px;background:var(--green)"></div><span style="color:var(--text2)">Isochoric (V=C)</span></div>
+      <div style="display:flex;align-items:center;gap:5px"><div style="width:18px;height:2px;background:var(--purple)"></div><span style="color:var(--text2)">Adiabatic</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 4: HEAT TRANSFER -->
+<section id="heat" class="reveal visible">
+  <div class="sec-header"><span class="sec-num">04</span><h2 class="sec-title">ความร้อนและการถ่ายโอนความร้อน</h2></div>
+
+  <div class="grid g2" style="margin-bottom:1rem">
+    <div class="card ca">
+      <div class="card-label">ความจุความร้อนและความร้อนแฝง</div>
+      <div class="eq-block" style="font-size:15px">Q = mcΔT</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">m = มวล (kg) · c = ความร้อนจำเพาะ (J/kg·K) · ΔT = การเปลี่ยนอุณหภูมิ</div>
+      <div class="eq-block" style="font-size:15px">Q = mL</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">L = ความร้อนแฝง (J/kg) · ไม่มีการเปลี่ยนอุณหภูมิ</div>
+      <hr class="div">
+      <div style="font-size:13px;color:var(--text2);line-height:1.9">
+        <div>c น้ำ = <strong style="color:var(--text)">4,186 J/kg·K</strong></div>
+        <div>L หลอมเหลวน้ำแข็ง = <strong style="color:var(--text)">334,000 J/kg</strong></div>
+        <div>L ระเหยน้ำ = <strong style="color:var(--text)">2,260,000 J/kg</strong></div>
+      </div>
+    </div>
+    <div class="card cb">
+      <div class="card-label">วิธีถ่ายโอนความร้อน</div>
+      <div style="display:flex;flex-direction:column;gap:0.5rem;margin-top:0.5rem">
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.75rem">
+          <div style="font-size:13px;font-weight:500;color:var(--red);margin-bottom:3px">การนำความร้อน (Conduction)</div>
+          <div class="eq-block r" style="font-size:13px;margin:4px 0">P = kA(ΔT/L)</div>
+          <div style="font-size:12px;color:var(--text3)">k = สภาพนำความร้อน · A = พื้นที่ · L = ความหนา</div>
+        </div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.75rem">
+          <div style="font-size:13px;font-weight:500;color:var(--orange);margin-bottom:3px">การพาความร้อน (Convection)</div>
+          <div style="font-size:12px;color:var(--text2)">ของไหลร้อนลอยขึ้น เย็นจมลง เกิดการหมุนเวียน</div>
+        </div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.75rem">
+          <div style="font-size:13px;font-weight:500;color:var(--amber);margin-bottom:3px">การแผ่รังสี (Radiation)</div>
+          <div class="eq-block am" style="font-size:13px;margin:4px 0">P = εσAT⁴</div>
+          <div style="font-size:12px;color:var(--text3)">σ = 5.67×10⁻⁸ W/m²K⁴ · ε = emissivity (0–1)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Heating curve -->
+  <div class="card">
+    <div class="card-label">กราฟอุณหภูมิ-ความร้อน (Heating Curve) ของน้ำ</div>
+    <canvas id="heating-canvas" height="250" style="width: 902px; background: var(--bg3); margin-top: 0.6rem; height: 200px;" width="1127"></canvas>
+    <div style="display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:0.5rem;font-size:12px;color:var(--text2)">
+      <div><span class="badge bg">A→B</span> ความร้อนน้ำแข็ง Q = mcΔT</div>
+      <div><span class="badge ba">B→C</span> หลอมเหลว Q = mL_f (T คงที่)</div>
+      <div><span class="badge bb">C→D</span> ความร้อนน้ำ Q = mcΔT</div>
+      <div><span class="badge bam">D→E</span> ระเหย Q = mL_v (T คงที่)</div>
+      <div><span class="badge bp">E→F</span> ความร้อนไอน้ำ</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= PART 2: SOLIDS & FLUIDS ============================= -->
+<div class="chapter-div reveal visible">
+  <div class="chapter-icon">🪨</div>
+  <div>
+    <div class="chapter-title">ภาค 2 — ของแข็งและของไหล</div>
+    <div class="chapter-sub">Solids &amp; Fluids · สมบัติเชิงกล</div>
+  </div>
+</div>
+
+<!-- SECTION 5: SOLIDS -->
+<section id="solid" class="reveal visible">
+  <div class="sec-header"><span class="sec-num">05</span><h2 class="sec-title">ของแข็ง — ความเค้นและความเครียด</h2></div>
+
+  <div class="grid g2" style="margin-bottom:1rem">
+    <div class="card ct">
+      <div class="card-label">ความเค้นและความเครียด</div>
+      <div class="eq-block t" style="font-size:15px">σ = F / A</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">σ = ความเค้น (Stress) · N/m² = Pa · F = แรง · A = พื้นที่</div>
+      <div class="eq-block t" style="font-size:15px">ε = ΔL / L₀</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">ε = ความเครียด (Strain) · ไม่มีหน่วย · ΔL = การยืด · L₀ = ความยาวเดิม</div>
+      <div class="eq-block t" style="font-size:15px">E = σ / ε = (F/A) / (ΔL/L₀)</div>
+      <div class="eq-sub">E = โมดูลัสของยัง (Young's Modulus) · Pa</div>
+      <div class="callout t" style="margin-top:0.75rem;font-size:13px">
+        E เหล็ก ≈ 200 GPa · E อะลูมิเนียม ≈ 70 GPa · E ยาง ≈ 0.01–0.1 GPa
+      </div>
+    </div>
+    <div class="card cp">
+      <div class="card-label">กราฟ Stress-Strain และค่าสำคัญ</div>
+      <canvas id="stress-canvas" height="250" style="width: 418px; background: var(--bg3); margin-top: 0.5rem; height: 200px;" width="522"></canvas>
+    </div>
+  </div>
+
+  <div class="grid g3">
+    <div class="card cg">
+      <div class="card-label">ความยืดหยุ่นและความเป็นพลาสติก</div>
+      <div style="font-size:13px;color:var(--text2);line-height:1.85;margin-top:0.3rem">
+        <div><strong style="color:var(--green)">บริเวณยืดหยุ่น:</strong> กลับสภาพเดิมได้</div>
+        <div>ปฏิบัติตาม <strong style="color:var(--text)">กฎของฮุค:</strong> F = kx</div>
+        <div><strong style="color:var(--amber)">จุด Yield:</strong> เริ่มเปลี่ยนรูปถาวร</div>
+        <div><strong style="color:var(--red)">จุดแตกหัก:</strong> วัสดุขาด</div>
+        <div>พื้นที่ใต้กราฟ = พลังงานที่วัสดุดูดซับ</div>
+      </div>
+    </div>
+    <div class="card cam">
+      <div class="card-label">โมดูลัสแรงเฉือนและแรงอัด</div>
+      <div class="eq-block am" style="font-size:13px">G = τ / γ</div>
+      <div class="eq-sub" style="margin-bottom:0.4rem">G = Shear Modulus · τ = Shear Stress · γ = Shear Strain</div>
+      <div class="eq-block am" style="font-size:13px">B = −P / (ΔV/V₀)</div>
+      <div class="eq-sub">B = Bulk Modulus · P = ความดัน · ΔV/V₀ = การเปลี่ยนปริมาตร</div>
+    </div>
+    <div class="card ca">
+      <div class="card-label">การขยายตัวเนื่องจากความร้อน</div>
+      <div class="eq-block" style="font-size:13px">ΔL = αL₀ΔT</div>
+      <div class="eq-sub" style="margin-bottom:0.4rem">α = สัมประสิทธิ์การขยายตัวเชิงเส้น (K⁻¹)</div>
+      <div class="eq-block" style="font-size:13px">ΔV = βV₀ΔT</div>
+      <div class="eq-sub">β ≈ 3α สำหรับของแข็ง · β = สัมประสิทธิ์เชิงปริมาตร</div>
+      <div style="font-size:12px;color:var(--text2);margin-top:0.5rem">α เหล็ก ≈ 12×10⁻⁶ K⁻¹ · α อะลูมิเนียม ≈ 23×10⁻⁶ K⁻¹</div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 6: FLUID STATICS -->
+<section id="fluid-static" class="reveal visible">
+  <div class="sec-header"><span class="sec-num">06</span><h2 class="sec-title">ของไหลสถิต (Fluid Statics)</h2></div>
+
+  <div class="grid g2" style="margin-bottom:1rem">
+    <div class="card cb">
+      <div class="card-label">ความดันของไหลและความดันบรรยากาศ</div>
+      <div class="eq-block b" style="font-size:15px">P = F / A</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">P = ความดัน (Pa = N/m²)</div>
+      <div class="eq-block b" style="font-size:15px">P = ρgh</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">ρ = ความหนาแน่น (kg/m³) · g = 9.8 m/s² · h = ความลึก</div>
+      <div class="eq-block b" style="font-size:14px">P_total = P₀ + ρgh</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">P₀ = ความดันบรรยากาศ = 101,325 Pa</div>
+      <hr class="div">
+      <div style="font-size:13px;color:var(--text2);line-height:1.9">
+        <div>ความดันไม่ขึ้นกับรูปร่างภาชนะ</div>
+        <div>ความดันเท่ากันในระดับเดียวกัน</div>
+        <div>ρ น้ำ = 1000 kg/m³ · ρ น้ำทะเล ≈ 1025 kg/m³</div>
+      </div>
+    </div>
+    <div class="card cg">
+      <div class="card-label">แรงลอยตัว (Buoyancy) — กฎของอาร์คิมิดีส</div>
+      <div class="eq-block g" style="font-size:16px">F_B = ρ_fluid · V_sub · g</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">V_sub = ปริมาตรส่วนที่จม (m³) · แรงลอยตัว = น้ำหนักของไหลที่ถูกแทนที่</div>
+      <hr class="div">
+      <div style="font-size:13px;color:var(--text2);line-height:1.9">
+        <div><span class="badge bg">ลอย</span> ρ_วัตถุ &lt; ρ_ของไหล → F_B &gt; W</div>
+        <div><span class="badge bam">สมดุล</span> ρ_วัตถุ = ρ_ของไหล → F_B = W</div>
+        <div><span class="badge br">จม</span> ρ_วัตถุ &gt; ρ_ของไหล → F_B &lt; W</div>
+        <div style="margin-top:0.4rem">เปอร์เซ็นต์ส่วนที่จม = ρ_วัตถุ/ρ_ของไหล × 100%</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Buoyancy interactive -->
+  <div class="card" style="margin-bottom:1rem">
+    <div class="card-label">แรงลอยตัวอินเทอร์แอคทีฟ</div>
+    <canvas id="buoy-canvas" height="250" style="width: 902px; background: var(--bg3); margin-top: 0.6rem; height: 200px;" width="1127"></canvas>
+    <div style="margin-top:0.75rem">
+      <div class="ctrl-row"><label>ความหนาแน่นวัตถุ</label><input type="range" id="buoy-rho" min="200" max="2000" value="800" step="50"><span class="val" id="buoy-rho-out">750 kg/m³</span></div>
+      <div class="ctrl-row"><label>ขนาดวัตถุ (m)</label><input type="range" id="buoy-size" min="2" max="8" value="4"><span class="val" id="buoy-size-out">7 cm</span></div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:0.6rem;font-size:13px;color:var(--text3)">
+      W = <span id="buoy-W" style="color:var(--red);font-family:var(--mono);font-weight:600;margin-left:4px">2.521</span> N &nbsp;
+      F_B = <span id="buoy-FB" style="color:var(--green);font-family:var(--mono);font-weight:600;margin-left:4px">3.361</span> N &nbsp;
+      สถานะ: <span id="buoy-state" style="color:var(--teal);font-weight:500;margin-left:4px">ลอย 🎈</span>
+    </div>
+  </div>
+
+  <div class="grid g2">
+    <div class="card ct">
+      <div class="card-label">กฎของปาสกาล</div>
+      <div class="eq-block t" style="font-size:15px">F₁/A₁ = F₂/A₂</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">ความดันส่งผ่านของไหลได้ทุกทิศทาง</div>
+      <div class="card-body" style="font-size:13px;line-height:1.85">
+        <div>ใช้งาน: แม่แรงไฮดรอลิก เบรกรถ</div>
+        <div>F₂ = F₁ × (A₂/A₁) → ขยายแรงได้</div>
+        <div>แต่ระยะเคลื่อนที่ d₂ = d₁ × (A₁/A₂)</div>
+        <div>พลังงานยังคงเดิม (W₁ = W₂)</div>
+      </div>
+    </div>
+    <div class="card cam">
+      <div class="card-label">ความตึงผิว (Surface Tension)</div>
+      <div class="eq-block am" style="font-size:14px">γ = F / L</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">γ = ความตึงผิว (N/m) · L = ความยาวเส้น</div>
+      <div class="card-body" style="font-size:13px;line-height:1.85">
+        <div>เกิดจากแรงดึงดูดระหว่างโมเลกุล</div>
+        <div>ทำให้แมลงเดินบนน้ำได้</div>
+        <div>แรงเส้นเอ็นยึดใน capillary tube</div>
+        <div>γ น้ำ (20°C) ≈ 0.073 N/m</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 7: FLUID DYNAMICS -->
+<section id="fluid-dynamic" class="reveal visible">
+  <div class="sec-header"><span class="sec-num">07</span><h2 class="sec-title">ของไหลพลวัต (Fluid Dynamics)</h2></div>
+
+  <div class="grid g2" style="margin-bottom:1rem">
+    <div class="card ca">
+      <div class="card-label">สมการความต่อเนื่อง (Continuity)</div>
+      <div class="eq-block" style="font-size:15px">A₁v₁ = A₂v₂</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">อัตราการไหลเชิงปริมาตรคงที่ (ของไหลอัดตัวไม่ได้)</div>
+      <div class="eq-block" style="font-size:14px">Q = Av = คงที่</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">Q = อัตราการไหล (m³/s)</div>
+      <hr class="div">
+      <div style="font-size:13px;color:var(--text2);line-height:1.85">
+        <div>ท่อแคบ → ของไหลไหลเร็วขึ้น</div>
+        <div>ท่อกว้าง → ของไหลไหลช้าลง</div>
+        <div>A₁ &lt; A₂ → v₁ &gt; v₂</div>
+      </div>
+    </div>
+    <div class="card cb">
+      <div class="card-label">สมการแบร์นูลลี (Bernoulli)</div>
+      <div class="eq-block b" style="font-size:13px">P + ½ρv² + ρgh = คงที่</div>
+      <div class="eq-sub" style="margin-bottom:0.5rem">ตามแนวเส้นกระแส (streamline)</div>
+      <div class="eq-block b" style="font-size:13px">P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂</div>
+      <hr class="div">
+      <div style="font-size:13px;color:var(--text2);line-height:1.85">
+        <div>P = ความดัน · ½ρv² = แรงดันพลวัต</div>
+        <div>ρgh = แรงดันสถิต (ความสูง)</div>
+        <div><strong style="color:var(--text)">v มาก → P น้อย</strong> (หลักการยก)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bernoulli interactive -->
+  <div class="card" style="margin-bottom:1rem">
+    <div class="card-label">แบร์นูลลีอินเทอร์แอคทีฟ — ท่อ Venturi</div>
+    <canvas id="bernoulli-canvas" height="250" style="width: 902px; background: var(--bg3); margin-top: 0.6rem; height: 200px;" width="1127"></canvas>
+    <div style="margin-top:0.75rem">
+      <div class="ctrl-row"><label>ความเร็ว v₁ (m/s)</label><input type="range" id="ber-v1" min="1" max="20" value="5"><span class="val" id="ber-v1-out">5 m/s</span></div>
+      <div class="ctrl-row"><label>อัตราส่วน A₂/A₁</label><input type="range" id="ber-ratio" min="10" max="80" value="30"><span class="val" id="ber-ratio-out">0.30</span></div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:2rem;margin-top:0.6rem;font-size:13px;color:var(--text3)">
+      v₂ = <span id="ber-v2" style="color:var(--accent2);font-family:var(--mono);font-weight:600;margin-left:4px">16.7</span> m/s &nbsp;
+      ΔP = <span id="ber-dp" style="color:var(--teal);font-family:var(--mono);font-weight:600;margin-left:4px">-126389</span> Pa
+    </div>
+  </div>
+
+  <div class="grid g3">
+    <div class="card cg">
+      <div class="card-label">การประยุกต์แบร์นูลลี</div>
+      <div style="font-size:13px;color:var(--text2);line-height:1.85;margin-top:0.3rem">
+        <div>✈ <strong style="color:var(--text)">ปีกเครื่องบิน:</strong> บนเร็ว P ต่ำ → แรงยก</div>
+        <div>🏎 <strong style="color:var(--text)">หัวฉีด Venturi:</strong> วัดอัตราการไหล</div>
+        <div>🔫 <strong style="color:var(--text)">กระบอกฉีดพ่น:</strong> ไอดีดของเหลวขึ้น</div>
+        <div>⚽ <strong style="color:var(--text)">ลูกบอลโค้ง:</strong> Magnus Effect</div>
+        <div>🌬 <strong style="color:var(--text)">ลมผ่านหน้าต่าง:</strong> ดูดม่านออก</div>
+      </div>
+    </div>
+    <div class="card co">
+      <div class="card-label">ความหนืด (Viscosity)</div>
+      <div class="eq-block o" style="font-size:13px">F = ηA(dv/dy)</div>
+      <div class="eq-sub" style="margin-bottom:0.4rem">η = ความหนืด (Pa·s) · dv/dy = อัตราเฉือน</div>
+      <div style="font-size:13px;color:var(--text2);line-height:1.85;margin-top:0.4rem">
+        <div>น้ำ η ≈ 10⁻³ Pa·s (20°C)</div>
+        <div>น้ำผึ้ง η ≈ 10 Pa·s</div>
+        <div>อุณหภูมิสูงขึ้น → η ลด (ของเหลว)</div>
+        <div>อุณหภูมิสูงขึ้น → η เพิ่ม (แก๊ส)</div>
+      </div>
+    </div>
+    <div class="card cp">
+      <div class="card-label">สมการ Poiseuille &amp; Reynolds</div>
+      <div class="eq-block p" style="font-size:12px">Q = πr⁴ΔP / (8ηL)</div>
+      <div class="eq-sub" style="margin-bottom:0.4rem">การไหลในท่อวงกลม (Laminar)</div>
+      <div class="eq-block p" style="font-size:12px">Re = ρvD / η</div>
+      <div class="eq-sub">Re &lt; 2300: Laminar · Re &gt; 4000: Turbulent</div>
+    </div>
+  </div>
+</section>
+
+<!-- SUMMARY -->
+<section id="summary" class="reveal">
+  <div class="sec-header"><span class="sec-num">สรุป</span><h2 class="sec-title">ตารางสรุปสูตรทั้งหมด</h2></div>
+
+  <div style="font-size:14px;font-weight:500;color:var(--accent);margin-bottom:0.75rem;font-family:var(--mono)">— แก๊สและอุณหพลศาสตร์ —</div>
+  <div class="table-wrap" style="margin-bottom:1rem">
+    <table class="sum-table">
+      <thead><tr><th>ปริมาณ</th><th>สมการ</th><th>หน่วย</th><th>หมายเหตุ</th></tr></thead>
+      <tbody>
+        <tr><td>กฎบอยล์</td><td><span class="ei">P₁V₁ = P₂V₂</span></td><td>—</td><td style="font-size:12px;color:var(--text3)">T คงที่</td></tr>
+        <tr><td>กฎชาร์ล</td><td><span class="ei">V₁/T₁ = V₂/T₂</span></td><td>—</td><td style="font-size:12px;color:var(--text3)">P คงที่, T เป็น K</td></tr>
+        <tr><td>กฎเกย์-ลูสแซก</td><td><span class="ei">P₁/T₁ = P₂/T₂</span></td><td>—</td><td style="font-size:12px;color:var(--text3)">V คงที่</td></tr>
+        <tr><td>แก๊สอุดมคติ</td><td><span class="ei">PV = nRT</span></td><td>Pa, m³, mol, K</td><td style="font-size:12px;color:var(--text3)">R = 8.314 J/mol·K</td></tr>
+        <tr><td>พลังงานจลน์โมเลกุล</td><td><span class="ei">E_k = 3/2 kT</span></td><td>J</td><td style="font-size:12px;color:var(--text3)">k = 1.38×10⁻²³</td></tr>
+        <tr><td>ความเร็ว rms</td><td><span class="ei">v_rms = √(3RT/M)</span></td><td>m/s</td><td style="font-size:12px;color:var(--text3)">M = kg/mol</td></tr>
+        <tr><td>กฎข้อ 1 อุณหพลศาสตร์</td><td><span class="ei">ΔU = Q − W</span></td><td>J</td><td style="font-size:12px;color:var(--text3)">W = PΔV</td></tr>
+        <tr><td>ประสิทธิภาพ Carnot</td><td><span class="ei">e = 1 − T_C/T_H</span></td><td>—</td><td style="font-size:12px;color:var(--text3)">T เป็น K</td></tr>
+        <tr><td>ความร้อนจำเพาะ</td><td><span class="ei">Q = mcΔT</span></td><td>J</td><td style="font-size:12px;color:var(--text3)">c_น้ำ = 4186 J/kg·K</td></tr>
+        <tr><td>ความร้อนแฝง</td><td><span class="ei">Q = mL</span></td><td>J</td><td style="font-size:12px;color:var(--text3)">ΔT = 0</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div style="font-size:14px;font-weight:500;color:var(--accent);margin-bottom:0.75rem;font-family:var(--mono)">— ของแข็งและของไหล —</div>
+  <div class="table-wrap">
+    <table class="sum-table">
+      <thead><tr><th>ปริมาณ</th><th>สมการ</th><th>หน่วย</th><th>หมายเหตุ</th></tr></thead>
+      <tbody>
+        <tr><td>ความเค้น</td><td><span class="ei">σ = F/A</span></td><td>Pa</td><td style="font-size:12px;color:var(--text3)">—</td></tr>
+        <tr><td>ความเครียด</td><td><span class="ei">ε = ΔL/L₀</span></td><td>—</td><td style="font-size:12px;color:var(--text3)">ไม่มีหน่วย</td></tr>
+        <tr><td>โมดูลัสของยัง</td><td><span class="ei">E = σ/ε</span></td><td>Pa</td><td style="font-size:12px;color:var(--text3)">ในบริเวณ Elastic</td></tr>
+        <tr><td>การขยายตัว</td><td><span class="ei">ΔL = αL₀ΔT</span></td><td>m</td><td style="font-size:12px;color:var(--text3)">α = K⁻¹</td></tr>
+        <tr><td>ความดันของไหล</td><td><span class="ei">P = P₀ + ρgh</span></td><td>Pa</td><td style="font-size:12px;color:var(--text3)">h = ความลึก</td></tr>
+        <tr><td>แรงลอยตัว</td><td><span class="ei">F_B = ρ_f·V_sub·g</span></td><td>N</td><td style="font-size:12px;color:var(--text3)">อาร์คิมิดีส</td></tr>
+        <tr><td>กฎปาสกาล</td><td><span class="ei">F₁/A₁ = F₂/A₂</span></td><td>—</td><td style="font-size:12px;color:var(--text3)">ความดันส่งผ่าน</td></tr>
+        <tr><td>ความต่อเนื่อง</td><td><span class="ei">A₁v₁ = A₂v₂</span></td><td>m³/s</td><td style="font-size:12px;color:var(--text3)">อัตราไหลคงที่</td></tr>
+        <tr><td>แบร์นูลลี</td><td><span class="ei">P + ½ρv² + ρgh = C</span></td><td>Pa</td><td style="font-size:12px;color:var(--text3)">ตามเส้นกระแส</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- PROBLEMS -->
+<section id="problems" class="reveal">
+  <div class="sec-header"><span class="sec-num">โจทย์</span><h2 class="sec-title">ตัวอย่างโจทย์พร้อมเฉลย</h2></div>
+
+  <div class="problem">
+    <div class="problem-head" onclick="tp(this)">
+      <span class="problem-num">โจทย์ 1 · กฎบอยล์</span>
+      <span class="problem-q">แก๊สในกระบอกสูบมีปริมาตร 8 L ที่ความดัน 2 atm อุณหภูมิคงที่ ถ้าอัดให้ปริมาตรเหลือ 2 L ความดันใหม่จะเป็นเท่าใด</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="problem-body">
+      <div class="given-box">P₁ = 2 atm · V₁ = 8 L · V₂ = 2 L · T คงที่</div>
+      <div class="step"><div class="step-num">1</div><div class="step-text">ใช้กฎของบอยล์: P₁V₁ = P₂V₂</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">P₂ = P₁V₁/V₂ = (2 × 8)/2 = <strong style="color:var(--accent2)">8 atm</strong></div></div>
+      <div class="answer-box"><div class="answer-label">คำตอบ</div><div class="answer-val">P₂ = 8 atm (ความดันเพิ่มขึ้น 4 เท่า เมื่อปริมาตรลดลง 4 เท่า)</div></div>
+    </div>
+  </div>
+
+  <div class="problem">
+    <div class="problem-head" onclick="tp(this)">
+      <span class="problem-num">โจทย์ 2 · แก๊สอุดมคติ</span>
+      <span class="problem-q">แก๊ส 3 โมล ที่อุณหภูมิ 27°C ความดัน 200 kPa จงหาปริมาตรของแก๊ส</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="problem-body">
+      <div class="given-box">n = 3 mol · T = 27°C = 300 K · P = 200,000 Pa · R = 8.314 J/mol·K</div>
+      <div class="step"><div class="step-num">1</div><div class="step-text">แปลงอุณหภูมิ: T = 27 + 273 = 300 K</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">PV = nRT → V = nRT/P<br>V = (3 × 8.314 × 300) / 200,000 = 7482.6 / 200,000</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-text">V = 0.03741 m³ = <strong style="color:var(--accent2)">37.4 L</strong></div></div>
+      <div class="answer-box"><div class="answer-label">คำตอบ</div><div class="answer-val">V ≈ 37.4 L (0.0374 m³)</div></div>
+    </div>
+  </div>
+
+  <div class="problem">
+    <div class="problem-head" onclick="tp(this)">
+      <span class="problem-num">โจทย์ 3 · อุณหพลศาสตร์</span>
+      <span class="problem-q">แก๊สรับความร้อน Q = 500 J และขยายตัวทำงาน W = 200 J จงหาการเปลี่ยนแปลงพลังงานภายใน ΔU และอธิบายทิศทางการเปลี่ยนแปลง</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="problem-body">
+      <div class="given-box">Q = +500 J (รับความร้อน) · W = +200 J (แก๊สทำงาน)</div>
+      <div class="step"><div class="step-num">1</div><div class="step-text">ΔU = Q − W = 500 − 200 = <strong style="color:var(--accent2)">+300 J</strong></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">ΔU = +300 J แสดงว่าพลังงานภายในระบบ<strong style="color:var(--green)">เพิ่มขึ้น 300 J</strong><br>นั่นคืออุณหภูมิของแก๊สสูงขึ้น</div></div>
+      <div class="answer-box"><div class="answer-label">คำตอบ</div><div class="answer-val">ΔU = +300 J (พลังงานภายในเพิ่มขึ้น → อุณหภูมิสูงขึ้น)</div></div>
+    </div>
+  </div>
+
+  <div class="problem">
+    <div class="problem-head" onclick="tp(this)">
+      <span class="problem-num">โจทย์ 4 · ความร้อนและเฟส</span>
+      <span class="problem-q">ต้องใช้ความร้อนเท่าใดในการเปลี่ยนน้ำแข็ง 0.5 kg ที่ −20°C ให้กลายเป็นไอน้ำที่ 100°C (c_น้ำแข็ง = 2090 J/kg·K, c_น้ำ = 4186, L_f = 334,000 J/kg, L_v = 2,260,000 J/kg)</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="problem-body">
+      <div class="given-box">m = 0.5 kg · ตั้งต้น −20°C สิ้นสุด 100°C (ไอน้ำ)</div>
+      <div class="step"><div class="step-num">1</div><div class="step-text">ให้ความร้อนน้ำแข็ง −20°C → 0°C:<br>Q₁ = mc_ice × ΔT = 0.5 × 2090 × 20 = <strong style="color:var(--accent2)">20,900 J</strong></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">หลอมน้ำแข็งที่ 0°C:<br>Q₂ = mL_f = 0.5 × 334,000 = <strong style="color:var(--accent2)">167,000 J</strong></div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-text">ให้ความร้อนน้ำ 0°C → 100°C:<br>Q₃ = mc_water × ΔT = 0.5 × 4186 × 100 = <strong style="color:var(--accent2)">209,300 J</strong></div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-text">ระเหยน้ำที่ 100°C:<br>Q₄ = mL_v = 0.5 × 2,260,000 = <strong style="color:var(--accent2)">1,130,000 J</strong></div></div>
+      <div class="step"><div class="step-num">5</div><div class="step-text">รวม: Q = 20,900 + 167,000 + 209,300 + 1,130,000 = <strong style="color:var(--accent2)">1,527,200 J ≈ 1.527 MJ</strong></div></div>
+      <div class="answer-box"><div class="answer-label">คำตอบ</div><div class="answer-val">Q_รวม ≈ 1,527,200 J ≈ 1.53 MJ (ส่วนใหญ่ใช้ระเหยน้ำ ~74%)</div></div>
+    </div>
+  </div>
+
+  <div class="problem">
+    <div class="problem-head" onclick="tp(this)">
+      <span class="problem-num">โจทย์ 5 · โมดูลัสของยัง</span>
+      <span class="problem-q">เส้นลวดเหล็กยาว 2 m พื้นที่หน้าตัด 1 mm² แขวนน้ำหนัก 100 N ลวดยืดออก 1 mm จงหา (ก) ความเค้น (ข) ความเครียด (ค) โมดูลัสของยัง</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="problem-body">
+      <div class="given-box">L₀ = 2 m · A = 1 mm² = 1×10⁻⁶ m² · F = 100 N · ΔL = 1 mm = 0.001 m</div>
+      <div class="step"><div class="step-num">ก</div><div class="step-text">σ = F/A = 100 / (1×10⁻⁶) = <strong style="color:var(--accent2)">10⁸ Pa = 100 MPa</strong></div></div>
+      <div class="step"><div class="step-num">ข</div><div class="step-text">ε = ΔL/L₀ = 0.001/2 = <strong style="color:var(--accent2)">5×10⁻⁴</strong> (ไม่มีหน่วย)</div></div>
+      <div class="step"><div class="step-num">ค</div><div class="step-text">E = σ/ε = 10⁸ / (5×10⁻⁴) = <strong style="color:var(--accent2)">2×10¹¹ Pa = 200 GPa</strong></div></div>
+      <div class="answer-box"><div class="answer-label">คำตอบ</div><div class="answer-val">σ = 100 MPa · ε = 5×10⁻⁴ · E = 200 GPa (สอดคล้องกับเหล็ก)</div></div>
+    </div>
+  </div>
+
+  <div class="problem">
+    <div class="problem-head" onclick="tp(this)">
+      <span class="problem-num">โจทย์ 6 · ความดันของไหล</span>
+      <span class="problem-q">เรือดำน้ำอยู่ที่ความลึก 200 m ในทะเล (ρ = 1025 kg/m³) จงหาความดันรวมที่กระทำต่อเรือดำน้ำ และแรงที่กระทำต่อหน้าต่างกลมรัศมี 15 cm</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="problem-body">
+      <div class="given-box">h = 200 m · ρ = 1025 kg/m³ · g = 9.8 m/s² · P₀ = 101,325 Pa · r = 0.15 m</div>
+      <div class="step"><div class="step-num">1</div><div class="step-text">P_water = ρgh = 1025 × 9.8 × 200 = 2,009,000 Pa ≈ 2.009 MPa</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">P_total = P₀ + P_water = 101,325 + 2,009,000 ≈ <strong style="color:var(--accent2)">2.11 MPa ≈ 20.9 atm</strong></div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-text">A = πr² = π × 0.15² = 0.0707 m²<br>F = P × A = 2,110,325 × 0.0707 ≈ <strong style="color:var(--accent2)">149,200 N ≈ 149 kN</strong></div></div>
+      <div class="answer-box"><div class="answer-label">คำตอบ</div><div class="answer-val">P_รวม ≈ 2.11 MPa · F บนหน้าต่าง ≈ 149 kN (≈ น้ำหนักรถยนต์ 15 คัน!)</div></div>
+    </div>
+  </div>
+
+  <div class="problem">
+    <div class="problem-head" onclick="tp(this)">
+      <span class="problem-num">โจทย์ 7 · แรงลอยตัว</span>
+      <span class="problem-q">ก้อนน้ำแข็ง 2 kg ลอยอยู่ในน้ำ (ρ_น้ำ = 1000 kg/m³, ρ_น้ำแข็ง = 917 kg/m³) จงหา (ก) ปริมาตรทั้งหมดของน้ำแข็ง (ข) สัดส่วนที่จมอยู่ใต้น้ำ</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="problem-body">
+      <div class="given-box">m = 2 kg · ρ_ice = 917 kg/m³ · ρ_water = 1000 kg/m³</div>
+      <div class="step"><div class="step-num">ก</div><div class="step-text">V_total = m/ρ_ice = 2/917 = <strong style="color:var(--accent2)">2.18×10⁻³ m³ = 2.18 L</strong></div></div>
+      <div class="step"><div class="step-num">ข</div><div class="step-text">ลอยสมดุล → F_B = W → ρ_water × V_sub × g = m × g<br>V_sub = m/ρ_water = 2/1000 = 2×10⁻³ m³</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-text">สัดส่วนจม = V_sub/V_total = (2×10⁻³)/(2.18×10⁻³) = <strong style="color:var(--accent2)">0.917 = 91.7%</strong></div></div>
+      <div class="answer-box"><div class="answer-label">คำตอบ</div><div class="answer-val">V = 2.18 L · น้ำแข็ง 91.7% จมใต้น้ำ (ตรงกับ ρ_ice/ρ_water)</div></div>
+      <div class="callout g" style="margin-top:0.75rem;font-size:13px">สัดส่วนที่จม = ρ_วัตถุ/ρ_ของไหล เสมอ · ภูเขาน้ำแข็ง 91.7% อยู่ใต้น้ำ!</div>
+    </div>
+  </div>
+
+  <div class="problem">
+    <div class="problem-head" onclick="tp(this)">
+      <span class="problem-num">โจทย์ 8 · แบร์นูลลี</span>
+      <span class="problem-q">น้ำไหลในท่อนอนราบ ส่วนที่ 1 เส้นผ่านศูนย์กลาง 6 cm ความดัน 3×10⁵ Pa ความเร็ว 2 m/s ส่วนที่ 2 เส้นผ่านศูนย์กลาง 3 cm จงหาความดันที่ส่วน 2 (ρ_น้ำ = 1000 kg/m³)</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="problem-body">
+      <div class="given-box">d₁ = 0.06 m · P₁ = 3×10⁵ Pa · v₁ = 2 m/s · d₂ = 0.03 m · h₁ = h₂ (นอนราบ)</div>
+      <div class="step"><div class="step-num">1</div><div class="step-text">A₁ = π(0.03)² = 2.827×10⁻³ m² · A₂ = π(0.015)² = 7.069×10⁻⁴ m²<br>สมการต่อเนื่อง: v₂ = v₁A₁/A₂ = 2 × (2.827/0.7069) = 2 × 4 = <strong style="color:var(--accent2)">8 m/s</strong></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">แบร์นูลลี (h เท่ากัน): P₁ + ½ρv₁² = P₂ + ½ρv₂²<br>P₂ = P₁ + ½ρ(v₁² − v₂²) = 3×10⁵ + ½×1000×(4 − 64)</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-text">P₂ = 300,000 + 500×(−60) = 300,000 − 30,000 = <strong style="color:var(--accent2)">270,000 Pa = 2.7×10⁵ Pa</strong></div></div>
+      <div class="answer-box"><div class="answer-label">คำตอบ</div><div class="answer-val">v₂ = 8 m/s · P₂ = 2.7×10⁵ Pa (ความดันลดลง เมื่อความเร็วเพิ่ม)</div></div>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  <div style="max-width:1100px;margin:0 auto;padding:0 1.5rem">
+    <div style="margin-bottom:0.5rem;font-size:14px;color:var(--text2)">แก๊ส · ความร้อน · ของแข็ง · ของไหล · ฟิสิกส์ ม.5</div>
+    <div style="color:var(--text3);font-family:var(--mono);font-size:12px">Thermodynamics &amp; Fluids Reference · Claude</div>
+  </div>
+</footer>
+</div>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:0.06});
+document.querySelectorAll('.reveal').forEach(r=>io.observe(r));
+function tp(h){const b=h.nextElementSibling,ic=h.querySelector('.toggle-icon');ic.textContent=b.classList.toggle('open')?'－':'＋';}
+function sc(id,h){
+  const c=document.getElementById(id),dpr=window.devicePixelRatio||1;
+  const pw=Math.max(180,c.parentElement.clientWidth-48);
+  c.width=pw*dpr;c.height=h*dpr;c.style.width=pw+'px';c.style.height=h+'px';
+  const ctx=c.getContext('2d');ctx.scale(dpr,dpr);return{c,ctx,W:pw,H:h};
+}
+
+/* ===== BOYLE GRAPH ===== */
+function drawBoyle(){
+  const{ctx,W,H}=sc('boyle-canvas',110);
+  ctx.fillStyle='#1c2230';ctx.fillRect(0,0,W,H);
+  const pad=28;const gW=W-pad-8,gH=H-pad-8;
+  ctx.strokeStyle='rgba(255,255,255,0.08)';ctx.lineWidth=0.5;
+  for(let i=1;i<4;i++){ctx.beginPath();ctx.moveTo(pad+i*gW/4,pad);ctx.lineTo(pad+i*gW/4,pad+gH);ctx.stroke();}
+  ctx.strokeStyle='rgba(255,255,255,0.15)';ctx.lineWidth=1.5;
+  ctx.beginPath();ctx.moveTo(pad,pad);ctx.lineTo(pad,pad+gH);ctx.lineTo(pad+gW,pad+gH);ctx.stroke();
+  ctx.strokeStyle='#e05c5c';ctx.lineWidth=2;ctx.beginPath();
+  for(let x=5;x<=gW;x++){const V=x/gW*10;const P=20/V;const py=pad+gH-(P/10)*gH;if(py>pad&&py<pad+gH)x===5?ctx.moveTo(pad+x,py):ctx.lineTo(pad+x,py);}
+  ctx.stroke();
+  ctx.fillStyle='rgba(255,255,255,0.3)';ctx.font='10px JetBrains Mono,monospace';
+  ctx.fillText('V→',pad+gW-18,pad+gH+12);ctx.fillText('P↑',4,pad+8);
+  ctx.fillStyle='#e05c5c';ctx.fillText('PV=c',pad+gW/2-10,pad+14);
+}
+
+/* ===== CHARLES GRAPH ===== */
+function drawCharles(){
+  const{ctx,W,H}=sc('charles-canvas',110);
+  ctx.fillStyle='#1c2230';ctx.fillRect(0,0,W,H);
+  const pad=28,gW=W-pad-8,gH=H-pad-8;
+  ctx.strokeStyle='rgba(255,255,255,0.15)';ctx.lineWidth=1.5;
+  ctx.beginPath();ctx.moveTo(pad,pad);ctx.lineTo(pad,pad+gH);ctx.lineTo(pad+gW,pad+gH);ctx.stroke();
+  ctx.strokeStyle='#58a6ff';ctx.lineWidth=2;ctx.beginPath();
+  ctx.moveTo(pad,pad+gH);ctx.lineTo(pad+gW,pad+5);ctx.stroke();
+  ctx.fillStyle='rgba(255,255,255,0.3)';ctx.font='10px JetBrains Mono,monospace';
+  ctx.fillText('T(K)→',pad+gW-30,pad+gH+12);ctx.fillText('V↑',4,pad+8);
+  ctx.fillStyle='#58a6ff';ctx.fillText('V/T=c',pad+gW/2-10,pad+25);
+}
+
+/* ===== GAY-LUSSAC GRAPH ===== */
+function drawGayLu(){
+  const{ctx,W,H}=sc('gaylu-canvas',110);
+  ctx.fillStyle='#1c2230';ctx.fillRect(0,0,W,H);
+  const pad=28,gW=W-pad-8,gH=H-pad-8;
+  ctx.strokeStyle='rgba(255,255,255,0.15)';ctx.lineWidth=1.5;
+  ctx.beginPath();ctx.moveTo(pad,pad);ctx.lineTo(pad,pad+gH);ctx.lineTo(pad+gW,pad+gH);ctx.stroke();
+  ctx.strokeStyle='#3fb950';ctx.lineWidth=2;ctx.beginPath();
+  ctx.moveTo(pad,pad+gH);ctx.lineTo(pad+gW,pad+5);ctx.stroke();
+  ctx.fillStyle='rgba(255,255,255,0.3)';ctx.font='10px JetBrains Mono,monospace';
+  ctx.fillText('T(K)→',pad+gW-30,pad+gH+12);ctx.fillText('P↑',4,pad+8);
+  ctx.fillStyle='#3fb950';ctx.fillText('P/T=c',pad+gW/2-10,pad+25);
+}
+
+/* ===== GAS SIM ===== */
+function updateGasSim(){
+  const T=+document.getElementById('gs-T').value;
+  const V=+document.getElementById('gs-V').value;
+  const n=+document.getElementById('gs-n').value;
+  document.getElementById('gs-T-out').textContent=T+' K';
+  document.getElementById('gs-V-out').textContent=V+' L';
+  document.getElementById('gs-n-out').textContent=n+' mol';
+  const R=8.314,P=n*R*T/(V*0.001);
+  const Ek=1.5*1.38e-23*T;
+  document.getElementById('gs-P').textContent=(P/1000).toFixed(1);
+  document.getElementById('gs-Ek').textContent=(Ek*1e21).toFixed(2);
+  drawGasSim(T,V,P);
+}
+function drawGasSim(T,V,P){
+  const{ctx,W,H}=sc('gas-sim-canvas',180);
+  ctx.fillStyle='#1c2230';ctx.fillRect(0,0,W,H);
+  const bx=W*0.05,by=H*0.05,bw=W*0.4,bh=H*0.85;
+  ctx.strokeStyle='rgba(255,255,255,0.2)';ctx.lineWidth=2;ctx.strokeRect(bx,by,bw,bh);
+  // piston
+  const pistH=Math.max(10,bh*(1-V/45));
+  ctx.fillStyle='rgba(255,255,255,0.12)';ctx.fillRect(bx+2,by+2,bw-4,pistH);
+  ctx.strokeStyle='rgba(255,255,255,0.4)';ctx.lineWidth=3;ctx.strokeRect(bx+2,by+pistH,bw-4,6);
+  // particles
+  const nPart=Math.min(40,Math.round(V*2+5));
+  if(!drawGasSim.parts||drawGasSim.lastN!==nPart){
+    drawGasSim.parts=Array.from({length:nPart},()=>({x:bx+10+Math.random()*(bw-20),y:by+pistH+10+Math.random()*(bh-pistH-20),vx:(Math.random()-0.5)*2,vy:(Math.random()-0.5)*2}));
+    drawGasSim.lastN=nPart;
+  }
+  const speed=Math.sqrt(T/300);
+  drawGasSim.parts.forEach(p=>{
+    const hot=T>400;
+    ctx.fillStyle=hot?'rgba(224,92,92,0.7)':'rgba(88,166,255,0.7)';
+    ctx.beginPath();ctx.arc(p.x,p.y,3,0,Math.PI*2);ctx.fill();
+    p.x+=p.vx*speed;p.y+=p.vy*speed;
+    if(p.x<bx+6||p.x>bx+bw-6)p.vx*=-1;
+    if(p.y<by+pistH+6||p.y>by+bh-6)p.vy*=-1;
+    p.x=Math.max(bx+6,Math.min(bx+bw-6,p.x));
+    p.y=Math.max(by+pistH+6,Math.min(by+bh-6,p.y));
+  });
+  // P bar
+  const px2=W*0.52,pW=W*0.42;
+  ctx.fillStyle='rgba(255,255,255,0.06)';ctx.fillRect(px2,by+20,pW,14);
+  const pFill=Math.min(pW,(P/1000000)*pW*5);
+  ctx.fillStyle=T>400?'#e05c5c':'#58a6ff';ctx.fillRect(px2,by+20,pFill,14);
+  ctx.fillStyle='rgba(255,255,255,0.4)';ctx.font='11px Sarabun,sans-serif';
+  ctx.fillText('P = '+(P/1000).toFixed(0)+' kPa',px2,by+50);
+  ctx.fillText('T = '+T+' K',px2,by+70);
+  ctx.fillText('V = '+V+' L',px2,by+90);
+  ctx.fillStyle=T>400?'rgba(224,92,92,0.5)':'rgba(88,166,255,0.5)';
+  ctx.font='11px Sarabun,sans-serif';ctx.fillText(T>400?'ร้อน':'เย็น',bx+bw/2,by+pistH/2+4);
+  ctx.textAlign='left';
+}
+['gs-T','gs-V','gs-n'].forEach(id=>document.getElementById(id).addEventListener('input',updateGasSim));
+
+/* ===== MOLECULE ANIMATION ===== */
+let molParts=[];let molRaf;
+function initMolecules(){
+  const{c,ctx,W,H}=sc('molecule-canvas',200);
+  molParts=Array.from({length:30},()=>({x:10+Math.random()*(W-20),y:10+Math.random()*(H-20),vx:(Math.random()-0.5)*3,vy:(Math.random()-0.5)*3,col:`hsl(${Math.random()*60+180},70%,60%)`}));
+  function loop(){
+    const T=+document.getElementById('mol-T').value;
+    const speed=Math.sqrt(T/300);
+    const dpr=window.devicePixelRatio||1;
+    const cW=parseInt(c.style.width)||W,cH=parseInt(c.style.height)||H;
+    ctx.clearRect(0,0,cW,cH);ctx.fillStyle='#1c2230';ctx.fillRect(0,0,cW,cH);
+    const col=T<300?'#58a6ff':T<600?'#e8a838':'#f85149';
+    molParts.forEach(p=>{
+      p.x+=p.vx*speed;p.y+=p.vy*speed;
+      if(p.x<6||p.x>cW-6)p.vx*=-1;if(p.y<6||p.y>cH-6)p.vy*=-1;
+      p.x=Math.max(6,Math.min(cW-6,p.x));p.y=Math.max(6,Math.min(cH-6,p.y));
+      ctx.fillStyle=col+'cc';ctx.beginPath();ctx.arc(p.x,p.y,5,0,Math.PI*2);ctx.fill();
+      ctx.strokeStyle=col+'44';ctx.lineWidth=0.5;
+      const vlen=Math.sqrt(p.vx*p.vx+p.vy*p.vy);
+      if(vlen>0)ctx.beginPath(),ctx.moveTo(p.x,p.y),ctx.lineTo(p.x+p.vx*speed*4,p.y+p.vy*speed*4),ctx.stroke();
+    });
+    ctx.fillStyle='rgba(255,255,255,0.35)';ctx.font='12px Sarabun,sans-serif';
+    ctx.fillText('T = '+T+' K · v_rms ∝ √T',10,20);
+    molRaf=requestAnimationFrame(loop);
+  }
+  cancelAnimationFrame(molRaf);loop();
+}
+document.getElementById('mol-T').addEventListener('input',function(){document.getElementById('mol-T-out').textContent=this.value+' K';});
+
+/* ===== PV DIAGRAM ===== */
+function drawPV(){
+  const{ctx,W,H}=sc('pv-canvas',200);
+  ctx.fillStyle='#1c2230';ctx.fillRect(0,0,W,H);
+  const pad=36,gW=W-pad-10,gH=H-pad-10;
+  ctx.strokeStyle='rgba(255,255,255,0.08)';ctx.lineWidth=0.5;
+  for(let i=1;i<4;i++){ctx.beginPath();ctx.moveTo(pad+i*gW/4,pad);ctx.lineTo(pad+i*gW/4,pad+gH);ctx.stroke();ctx.beginPath();ctx.moveTo(pad,pad+i*gH/4);ctx.lineTo(pad+gW,pad+i*gH/4);ctx.stroke();}
+  ctx.strokeStyle='rgba(255,255,255,0.2)';ctx.lineWidth=1.5;
+  ctx.beginPath();ctx.moveTo(pad,pad);ctx.lineTo(pad,pad+gH);ctx.lineTo(pad+gW,pad+gH);ctx.stroke();
+  function xScale(V){return pad+((V-1)/9)*gW;}function yScale(P){return pad+gH-((P-1)/9)*gH;}
+  // Isothermal
+  ctx.strokeStyle='#e05c5c';ctx.lineWidth=2;ctx.beginPath();
+  for(let V=1.2;V<=9;V+=0.1){const P=9/V;if(P>=1&&P<=9)ctx.lineTo(xScale(V),yScale(P));}ctx.stroke();
+  // Isobaric (P=4)
+  ctx.strokeStyle='#58a6ff';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(xScale(2),yScale(4));ctx.lineTo(xScale(8),yScale(4));ctx.stroke();
+  // Isochoric (V=4)
+  ctx.strokeStyle='#3fb950';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(xScale(4),yScale(2));ctx.lineTo(xScale(4),yScale(8));ctx.stroke();
+  // Adiabatic
+  ctx.strokeStyle='#bc8cff';ctx.lineWidth=2;ctx.beginPath();
+  for(let V=1.5;V<=9;V+=0.1){const P=18/Math.pow(V,1.4);if(P>=1&&P<=9)ctx.lineTo(xScale(V),yScale(P));}ctx.stroke();
+  ctx.fillStyle='rgba(255,255,255,0.3)';ctx.font='11px JetBrains Mono,monospace';
+  ctx.fillText('V→',pad+gW-12,pad+gH+14);ctx.save();ctx.translate(14,pad+gH/2);ctx.rotate(-Math.PI/2);ctx.fillText('P↑',0,0);ctx.restore();
+}
+
+/* ===== HEATING CURVE ===== */
+function drawHeating(){
+  const{ctx,W,H}=sc('heating-canvas',200);
+  ctx.fillStyle='#1c2230';ctx.fillRect(0,0,W,H);
+  const pad=36,gW=W-pad-10,gH=H-pad-10;
+  ctx.strokeStyle='rgba(255,255,255,0.08)';ctx.lineWidth=0.5;ctx.setLineDash([4,4]);
+  const temps=[-20,0,0,100,100,120];const Ys=temps.map(t=>{const mn=-20,mx=120;return pad+gH-(t-mn)/(mx-mn)*gH;});
+  temps.forEach((t,i)=>{ctx.beginPath();ctx.moveTo(pad,Ys[i]);ctx.lineTo(pad+gW,Ys[i]);ctx.stroke();});
+  ctx.setLineDash([]);
+  const segs=[{x1:0,x2:0.1,y1:0,y2:1,col:'#3fb9e0',lbl:'A→B'},{x1:0.1,x2:0.25,y1:1,y2:1,col:'#e05c5c',lbl:'B→C'},{x1:0.25,x2:0.5,y1:1,y2:3,col:'#58a6ff',lbl:'C→D'},{x1:0.5,x2:0.75,y1:3,y2:3,col:'#e8a838',lbl:'D→E'},{x1:0.75,x2:1,y1:3,y2:5,col:'#bc8cff',lbl:'E→F'}];
+  segs.forEach(s=>{
+    ctx.strokeStyle=s.col;ctx.lineWidth=2.5;ctx.beginPath();
+    ctx.moveTo(pad+s.x1*gW,Ys[s.y1]);ctx.lineTo(pad+s.x2*gW,Ys[s.y2]);ctx.stroke();
+    ctx.fillStyle=s.col;ctx.font='10px Sarabun,sans-serif';ctx.textAlign='center';
+    ctx.fillText(s.lbl,pad+(s.x1+s.x2)/2*gW,Ys[s.y1]-6);
+  });
+  ctx.strokeStyle='rgba(255,255,255,0.2)';ctx.lineWidth=1.5;
+  ctx.beginPath();ctx.moveTo(pad,pad);ctx.lineTo(pad,pad+gH);ctx.lineTo(pad+gW,pad+gH);ctx.stroke();
+  ctx.fillStyle='rgba(255,255,255,0.3)';ctx.font='10px JetBrains Mono,monospace';ctx.textAlign='left';
+  ctx.fillText('Q→',pad+gW-18,pad+gH+14);ctx.save();ctx.translate(14,pad+gH/2);ctx.rotate(-Math.PI/2);ctx.fillText('T°C',0,0);ctx.restore();
+  ['−20','0','100','120'].forEach((t,i)=>{const yi=[5,1,3,4];ctx.fillStyle='rgba(255,255,255,0.3)';ctx.fillText(t,2,Ys[yi[i]]+4);});
+}
+
+/* ===== STRESS-STRAIN ===== */
+function drawStress(){
+  const{ctx,W,H}=sc('stress-canvas',200);
+  ctx.fillStyle='#1c2230';ctx.fillRect(0,0,W,H);
+  const pad=30,gW=W-pad-10,gH=H-pad-10;
+  ctx.strokeStyle='rgba(255,255,255,0.08)';ctx.lineWidth=0.5;ctx.setLineDash([4,4]);
+  [[0.3,0,'yield'],[0.7,0,'ultimate'],[1,0,'fracture']].forEach(([fx])=>{ctx.beginPath();ctx.moveTo(pad+fx*gW,pad);ctx.lineTo(pad+fx*gW,pad+gH);ctx.stroke();});
+  ctx.setLineDash([]);
+  ctx.strokeStyle='rgba(255,255,255,0.2)';ctx.lineWidth=1.5;
+  ctx.beginPath();ctx.moveTo(pad,pad);ctx.lineTo(pad,pad+gH);ctx.lineTo(pad+gW,pad+gH);ctx.stroke();
+  // linear elastic
+  ctx.strokeStyle='#3fb9e0';ctx.lineWidth=2.5;ctx.beginPath();ctx.moveTo(pad,pad+gH);ctx.lineTo(pad+0.3*gW,pad+0.15*gH);ctx.stroke();
+  // plastic region
+  ctx.strokeStyle='#e8a838';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(pad+0.3*gW,pad+0.15*gH);
+  ctx.bezierCurveTo(pad+0.45*gW,pad+0.05*gH,pad+0.6*gW,pad+0.1*gH,pad+0.7*gW,pad+0.08*gH);ctx.stroke();
+  // fracture
+  ctx.strokeStyle='#f85149';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(pad+0.7*gW,pad+0.08*gH);
+  ctx.bezierCurveTo(pad+0.85*gW,pad+0.2*gH,pad+0.95*gW,pad+0.4*gH,pad+gW,pad+0.5*gH);ctx.stroke();
+  // labels
+  ctx.fillStyle='rgba(63,185,224,0.7)';ctx.font='10px Sarabun,sans-serif';ctx.textAlign='center';
+  ctx.fillText('ยืดหยุ่น',pad+0.15*gW,pad+0.35*gH);
+  ctx.fillStyle='rgba(232,168,56,0.7)';ctx.fillText('พลาสติก',pad+0.5*gW,pad+0.25*gH);
+  ctx.fillStyle='rgba(248,81,73,0.7)';ctx.fillText('แตกหัก',pad+0.88*gW,pad+0.55*gH);
+  ctx.fillStyle='rgba(255,255,255,0.3)';ctx.font='10px JetBrains Mono,monospace';
+  ctx.fillText('ε→',pad+gW-12,pad+gH+14);ctx.textAlign='left';ctx.save();ctx.translate(12,pad+gH/2);ctx.rotate(-Math.PI/2);ctx.fillText('σ↑',0,0);ctx.restore();
+  // yield point dot
+  ctx.fillStyle='#e8a838';ctx.beginPath();ctx.arc(pad+0.3*gW,pad+0.15*gH,5,0,Math.PI*2);ctx.fill();
+  ctx.fillStyle='rgba(255,255,255,0.4)';ctx.font='10px Sarabun,sans-serif';ctx.fillText('Yield',pad+0.3*gW-14,pad+0.12*gH-8);
+}
+
+/* ===== BUOYANCY ===== */
+function drawBuoyancy(){
+  const rho=+document.getElementById('buoy-rho').value;
+  const size=+document.getElementById('buoy-size').value;
+  document.getElementById('buoy-rho-out').textContent=rho+' kg/m³';
+  document.getElementById('buoy-size-out').textContent=size+' cm';
+  const rhoW=1000,g=9.8,V=Math.pow(size/100,3);
+  const W2=rho*V*g,FB=rhoW*V*g;
+  const pct=Math.min(1,rho/rhoW);
+  document.getElementById('buoy-W').textContent=W2.toFixed(3);
+  document.getElementById('buoy-FB').textContent=FB.toFixed(3);
+  document.getElementById('buoy-state').textContent=rho<rhoW?'ลอย 🎈':rho===rhoW?'สมดุล ⚖':'จม ⬇';
+
+  const{ctx,W3,H}=sc('buoy-canvas',200);const W=parseInt(document.getElementById('buoy-canvas').style.width)||400;const H2=200;
+  ctx.fillStyle='#1c2230';ctx.fillRect(0,0,W,H2);
+  const waterY=H2*0.35;
+  // water
+  ctx.fillStyle='rgba(88,166,255,0.15)';ctx.fillRect(0,waterY,W,H2-waterY);
+  ctx.strokeStyle='rgba(88,166,255,0.3)';ctx.lineWidth=1;ctx.setLineDash([6,4]);
+  ctx.beginPath();ctx.moveTo(0,waterY);ctx.lineTo(W,waterY);ctx.stroke();ctx.setLineDash([]);
+  ctx.fillStyle='rgba(255,255,255,0.15)';ctx.font='11px Sarabun,sans-serif';ctx.fillText('ผิวน้ำ',6,waterY-4);
+  // block
+  const bsize=Math.min(60,size*8);
+  const subFrac=pct;const bY=waterY-bsize*(1-subFrac)-2;
+  const hue=rho<500?210:rho<900?30:rho<1100?0:240;
+  ctx.fillStyle=`hsla(${hue},60%,55%,0.5)`;ctx.strokeStyle=`hsla(${hue},60%,70%,0.8)`;ctx.lineWidth=2;
+  ctx.fillRect(W/2-bsize/2,bY,bsize,bsize);ctx.strokeRect(W/2-bsize/2,bY,bsize,bsize);
+  // arrows
+  const arrowBase=bY+bsize/2;const wScale=Math.min(50,W2*500);const fScale=Math.min(50,FB*500);
+  // Weight down
+  ctx.strokeStyle='#f85149';ctx.lineWidth=2;
+  ctx.beginPath();ctx.moveTo(W/2,arrowBase-wScale/2);ctx.lineTo(W/2,arrowBase+wScale/2);ctx.stroke();
+  ctx.fillStyle='#f85149';ctx.beginPath();ctx.moveTo(W/2,arrowBase+wScale/2+6);ctx.lineTo(W/2-5,arrowBase+wScale/2);ctx.lineTo(W/2+5,arrowBase+wScale/2);ctx.closePath();ctx.fill();
+  ctx.fillStyle='#f85149';ctx.font='11px Sarabun,sans-serif';ctx.textAlign='right';ctx.fillText('W',W/2-8,arrowBase+wScale/2);
+  // Buoyancy up
+  ctx.strokeStyle='#3fb950';ctx.lineWidth=2;
+  ctx.beginPath();ctx.moveTo(W/2+20,arrowBase+fScale/2);ctx.lineTo(W/2+20,arrowBase-fScale/2);ctx.stroke();
+  ctx.fillStyle='#3fb950';ctx.beginPath();ctx.moveTo(W/2+20,arrowBase-fScale/2-6);ctx.lineTo(W/2+15,arrowBase-fScale/2);ctx.lineTo(W/2+25,arrowBase-fScale/2);ctx.closePath();ctx.fill();
+  ctx.fillStyle='#3fb950';ctx.textAlign='left';ctx.fillText('F_B',W/2+24,arrowBase-fScale/2);
+  // density labels
+  ctx.fillStyle='rgba(255,255,255,0.4)';ctx.textAlign='center';ctx.font='11px Sarabun,sans-serif';
+  ctx.fillText('ρ_วัตถุ = '+rho,W*0.75,H2-20);ctx.fillText('ρ_น้ำ = 1000',W*0.25,H2-20);
+  ctx.textAlign='left';
+}
+['buoy-rho','buoy-size'].forEach(id=>document.getElementById(id).addEventListener('input',drawBuoyancy));
+
+/* ===== BERNOULLI INTERACTIVE ===== */
+function drawBernoulli(){
+  const v1=+document.getElementById('ber-v1').value;
+  const ratio=+document.getElementById('ber-ratio').value/100;
+  const v2=v1/ratio;
+  const rho=1000;const dP=0.5*rho*(v2*v2-v1*v1);
+  document.getElementById('ber-v1-out').textContent=v1+' m/s';
+  document.getElementById('ber-ratio-out').textContent=ratio.toFixed(2);
+  document.getElementById('ber-v2').textContent=v2.toFixed(1);
+  document.getElementById('ber-dp').textContent=(-dP).toFixed(0);
+
+  const{ctx,W,H}=sc('bernoulli-canvas',200);
+  ctx.fillStyle='#1c2230';ctx.fillRect(0,0,W,H);
+  const mid=H/2;const pipeH1=60,pipeH2=Math.max(12,pipeH1*ratio);
+  // pipe walls
+  const seg1End=W*0.3,seg2Start=W*0.7;
+  // top wall
+  ctx.fillStyle='rgba(255,255,255,0.08)';
+  ctx.beginPath();ctx.moveTo(0,mid-pipeH1/2);ctx.lineTo(seg1End,mid-pipeH1/2);
+  ctx.lineTo(seg2Start,mid-pipeH2/2);ctx.lineTo(W,mid-pipeH2/2);
+  ctx.lineTo(W,mid-pipeH2/2-10);ctx.lineTo(seg2Start,mid-pipeH2/2-10);
+  ctx.lineTo(seg1End,mid-pipeH1/2-10);ctx.lineTo(0,mid-pipeH1/2-10);ctx.closePath();ctx.fill();
+  ctx.strokeStyle='rgba(255,255,255,0.25)';ctx.lineWidth=1.5;
+  ctx.beginPath();ctx.moveTo(0,mid-pipeH1/2);ctx.lineTo(seg1End,mid-pipeH1/2);ctx.lineTo(seg2Start,mid-pipeH2/2);ctx.lineTo(W,mid-pipeH2/2);ctx.stroke();
+  // bottom wall
+  ctx.fillStyle='rgba(255,255,255,0.08)';
+  ctx.beginPath();ctx.moveTo(0,mid+pipeH1/2);ctx.lineTo(seg1End,mid+pipeH1/2);
+  ctx.lineTo(seg2Start,mid+pipeH2/2);ctx.lineTo(W,mid+pipeH2/2);
+  ctx.lineTo(W,mid+pipeH2/2+10);ctx.lineTo(seg2Start,mid+pipeH2/2+10);
+  ctx.lineTo(seg1End,mid+pipeH1/2+10);ctx.lineTo(0,mid+pipeH1/2+10);ctx.closePath();ctx.fill();
+  ctx.strokeStyle='rgba(255,255,255,0.25)';
+  ctx.beginPath();ctx.moveTo(0,mid+pipeH1/2);ctx.lineTo(seg1End,mid+pipeH1/2);ctx.lineTo(seg2Start,mid+pipeH2/2);ctx.lineTo(W,mid+pipeH2/2);ctx.stroke();
+  // flow arrows in pipe 1
+  const nArr1=3,nArr2=Math.max(2,Math.round(nArr1/ratio));
+  const aLen1=Math.min(35,v1*3),aLen2=Math.min(50,v2*2);
+  for(let i=0;i<nArr1;i++){const fy=mid-pipeH1/2+10+(i/(nArr1-1))*(pipeH1-20);const ax=W*0.15;ctx.strokeStyle='rgba(63,185,224,0.5)';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(ax,fy);ctx.lineTo(ax+aLen1,fy);ctx.stroke();ctx.fillStyle='rgba(63,185,224,0.5)';ctx.beginPath();ctx.moveTo(ax+aLen1+5,fy);ctx.lineTo(ax+aLen1,fy-3);ctx.lineTo(ax+aLen1,fy+3);ctx.closePath();ctx.fill();}
+  for(let i=0;i<Math.min(5,nArr2);i++){const fy=mid-pipeH2/2+5+(i/Math.max(1,Math.min(4,nArr2)-1))*(pipeH2-10);const ax=W*0.78;ctx.strokeStyle='rgba(248,81,73,0.6)';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(ax,fy);ctx.lineTo(ax+aLen2,fy);ctx.stroke();ctx.fillStyle='rgba(248,81,73,0.6)';ctx.beginPath();ctx.moveTo(ax+aLen2+5,fy);ctx.lineTo(ax+aLen2,fy-3);ctx.lineTo(ax+aLen2,fy+3);ctx.closePath();ctx.fill();}
+  // pressure gauges
+  const gx1=W*0.15,gx2=W*0.78;const P1h=Math.min(40,50);const P2h=Math.min(40,50*(1-(-dP)/500000));
+  ctx.fillStyle='rgba(63,185,224,0.2)';ctx.fillRect(gx1-8,mid-pipeH1/2-50,16,50);
+  ctx.fillStyle='#3fb9e0';ctx.fillRect(gx1-8,mid-pipeH1/2-P1h,16,P1h);
+  ctx.strokeStyle='rgba(63,185,224,0.4)';ctx.lineWidth=1;ctx.strokeRect(gx1-8,mid-pipeH1/2-50,16,50);
+  const P2show=Math.max(5,P1h+(-dP)/10000);
+  ctx.fillStyle='rgba(248,81,73,0.2)';ctx.fillRect(gx2-8,mid-pipeH2/2-50,16,50);
+  ctx.fillStyle='#f85149';ctx.fillRect(gx2-8,mid-pipeH2/2-Math.min(50,Math.max(2,P2show)),16,Math.min(50,Math.max(2,P2show)));
+  ctx.strokeStyle='rgba(248,81,73,0.4)';ctx.lineWidth=1;ctx.strokeRect(gx2-8,mid-pipeH2/2-50,16,50);
+  ctx.fillStyle='rgba(255,255,255,0.4)';ctx.font='11px Sarabun,sans-serif';ctx.textAlign='center';
+  ctx.fillText('v₁='+v1,gx1,mid+pipeH1/2+24);ctx.fillText('P₁ สูง',gx1,mid-pipeH1/2-54);
+  ctx.fillText('v₂='+v2.toFixed(0),gx2,mid+pipeH2/2+24);ctx.fillText('P₂ ต่ำ',gx2,mid-pipeH2/2-54);
+  ctx.textAlign='left';
+}
+['ber-v1','ber-ratio'].forEach(id=>document.getElementById(id).addEventListener('input',drawBernoulli));
+
+function initAll(){
+  drawBoyle();drawCharles();drawGayLu();updateGasSim();initMolecules();
+  drawPV();drawHeating();drawStress();drawBuoyancy();drawBernoulli();
+}
+window.addEventListener('resize',()=>{
+  drawBoyle();drawCharles();drawGayLu();drawPV();drawHeating();drawStress();drawBuoyancy();drawBernoulli();
+});
+initAll();
+</script>
+
+
+</body></html>
